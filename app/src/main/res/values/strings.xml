@@ -1,0 +1,123 @@
+<!--
+  Liar-Bishop-toolkit - Android toolkit for Bishop file formats
+  Copyright (c) 2026 BYZYMZ
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the GNU Affero General Public License as published
+  by the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU Affero General Public License for more details.
+
+  You should have received a copy of the GNU Affero General Public License
+  along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liar-Bishop-ToolKit-Shell</string>
+    <string name="create">创作</string>
+    <string name="explore">工具</string>
+    <string name="settings">设置</string>
+    <string name="contributors">贡献者</string>
+    <string name="back">返回</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确定</string>
+    <string name="close">关闭</string>
+    <string name="save">保存</string>
+    <string name="error">错误</string>
+    <string name="success">成功</string>
+    <string name="processing">处理中</string>
+    <string name="completed">完成</string>
+    <string name="current_file">当前文件: %s</string>
+    <string name="progress_percent">%d%%</string>
+    <string name="icon_shape_none">无</string>
+    <string name="icon_shape_circle">圆形</string>
+    <string name="icon_shape_rounded_small">小圆角</string>
+    <string name="icon_shape_rounded_medium">中圆角</string>
+    <string name="icon_shape_rounded_large">大圆角</string>
+    <string name="icon_shape_cut">切角</string>
+    <string name="icon_shape_cookie9">九瓣饼干</string>
+    <string name="icon_shape_cookie6">六瓣饼干</string>
+    <string name="icon_shape_cookie4">四瓣饼干</string>
+    <string name="icon_shape_clover4">四叶草</string>
+    <string name="icon_shape_clover8">八叶草</string>
+    <string name="icon_shape_sunny">阳光</string>
+    <string name="icon_shape_very_sunny">强光</string>
+    <string name="icon_shape_flower">花朵</string>
+    <string name="icon_shape_burst">爆炸</string>
+    <string name="icon_shape_soft_burst">柔爆</string>
+    <string name="icon_shape_gem">宝石</string>
+    <string name="icon_shape_diamond">菱形</string>
+    <string name="icon_shape_puffy">蓬松</string>
+    <string name="icon_shape_puffy_diamond">蓬松菱形</string>
+    <string name="external_link">外部链接</string>
+    <string name="go_to">前往</string>
+    <string name="more">更多</string>
+    <string name="category_bishoptool">BISHOPTOOLKIT</string>
+    <string name="crash_title">哎呀……出错了</string>
+    <string name="crash_subtitle">你可以使用下面的选项与我联系，我会尽力找到解决方案。\n（别忘了附上日志文件）</string>
+    <string name="crash_btn_send_log">发送日志</string>
+    <string name="crash_btn_contact_me">联系我</string>
+    <string name="crash_btn_report_issue">提交问题</string>
+    <string name="crash_btn_restart">重启应用</string>
+    <string name="crash_btn_copy">复制日志</string>
+    <string name="crash_toast_copied">已复制到剪贴板</string>
+    <string name="crash_toast_qq_not_found">未找到 QQ，请手动搜索</string>
+    <string name="crash_card_expand">展开</string>
+    <string name="crash_card_collapse">收起</string>
+    <string name="crash_card_icon_desc">崩溃信息</string>
+    <string name="crash_log_label">崩溃日志</string>
+    <string name="crash_share_title">分享崩溃日志</string>
+    <string name="crash_share_filename">crash_log.txt</string>
+    <string name="crash_toast_send_failed">文件创建失败，请尝试复制日志</string>
+    <string name="update">更新</string>
+    <string name="github">GitHub</string>
+    <string name="contributor_byzymz_name">BYZYMZ</string>
+    <string name="contributor_byzymz_desc">项目作者 &amp; 主要开发者</string>
+    <string name="acknowledgements">鸣谢</string>
+    <string name="developer_test_a_name">crskycode</string>
+    <string name="developer_test_a_desc">原始 C# 功能实现，为本项目 C++ 实现提供重要参考</string>
+    <string name="chip_desc_repository">存储库</string>
+    <string name="chip_desc_license">开源协议</string>
+    <string name="chip_title_license">AGPL-3.0</string>
+    <string name="permission_required">所需权限</string>
+    <string name="permission_required_desc">授予文件管理权限</string>
+    <string name="shell_batch_result">批量处理完成成功: %1$d 个失败: %2$d 个</string>
+    <string name="shell_dialog_select_function">选择处理功能</string>
+    <string name="shell_error_execution_failed">处理失败</string>
+    <string name="shell_error_file_not_exist">输入无效，请重新输入指定路径不存在</string>
+    <string name="shell_error_function_not_found">未找到对应的函数配置</string>
+    <string name="shell_error_no_match">未找到匹配的处理功能</string>
+    <string name="shell_error_process_failed">处理失败: %s</string>
+    <string name="shell_error_unknown">发生错误</string>
+    <string name="shell_input_path">输入路径</string>
+    <string name="shell_param_count">参数: %d 个</string>
+    <string name="shell_param_no">No</string>
+    <string name="shell_param_number">数值</string>
+    <string name="shell_param_path">路径</string>
+    <string name="shell_param_string">字符串</string>
+    <string name="shell_param_yes">Yes</string>
+    <string name="shell_processing">处理中…</string>
+    <string name="shell_result_error">错误</string>
+    <string name="shell_result_success">完成</string>
+    <string name="shell_run_func">Run-Func</string>
+    <string name="shell_select_func">Select-Func</string>
+    <string name="shell_success_with_time">处理完成，耗时: %.3f 秒</string>
+    <string name="shell_error_path_empty">请先输入文件路径</string>
+    <string name="shell_time_cost">耗时: %.4fs</string>
+    <string name="notif_channel_name">文件处理实时进度</string>
+    <string name="notif_processing_title">文件处理</string>
+    <string name="notif_processing_default_msg">正在处理...</string>
+    <string name="notif_processing_capsule">处理中</string>
+    <string name="notif_complete_title">处理完成</string>
+    <string name="notif_fail_title">处理失败</string>
+    <string name="notif_complete_counts">成功: %1$d, 失败: %2$d</string>
+    <string name="notif_complete_capsule">已完成</string>
+    <string name="notif_fail_capsule">失败</string>
+    <string name="notif_action_ok">确定</string>
+    <string name="shellfiles">Shell</string>
+</resources>

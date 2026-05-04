@@ -1,0 +1,78 @@
+[versions]
+coreKtx             = "1.17.0"
+coreDesugar         = "2.1.5"
+coreSplashscreen    = "1.0.1"
+
+composeBom          = "2026.03.00" 
+navigationCompose   = "2.9.3"
+material3           = "1.5.0-alpha15"
+
+activityCompose     = "1.12.3"
+lifecycle           = "2.10.0"
+
+kotlinxSerialization = "1.9.0"
+
+coil                = "3.4.0"
+
+preference          = "1.2.1"
+documentfile        = "1.0.1"
+
+materialKolor       = "4.1.1"
+imageToolboxLibs    = "4.8.3"
+composeShadowsPlus  = "1.0.4"
+shadowGadgets       = "2.3.1"
+
+accompanistPermissions = "0.34.0"
+
+[libraries]
+desugar-jdk-libs            = { module = "com.android.tools:desugar_jdk_libs",                              version.ref = "coreDesugar" }
+
+core-ktx                    = { module = "androidx.core:core-ktx",                                          version.ref = "coreKtx" }
+core-splashscreen           = { module = "androidx.core:core-splashscreen",                                 version.ref = "coreSplashscreen" }
+preference                  = { module = "androidx.preference:preference",                                   version.ref = "preference" }
+documentfile                = { module = "androidx.documentfile:documentfile",                               version.ref = "documentfile" }
+
+compose-bom                 = { module = "androidx.compose:compose-bom",                                    version.ref = "composeBom" }
+compose-ui                  = { module = "androidx.compose.ui:ui" }
+compose-ui-graphics         = { module = "androidx.compose.ui:ui-graphics" }
+compose-ui-tooling-preview  = { module = "androidx.compose.ui:ui-tooling-preview" }
+compose-ui-tooling          = { module = "androidx.compose.ui:ui-tooling" }
+compose-ui-test-manifest    = { module = "androidx.compose.ui:ui-test-manifest" }
+compose-animation           = { module = "androidx.compose.animation:animation" }
+compose-material3           = { module = "androidx.compose.material3:material3",                            version.ref = "material3" }
+compose-material-icons      = { module = "androidx.compose.material:material-icons-extended" }
+navigation-compose          = { module = "androidx.navigation:navigation-compose",                          version.ref = "navigationCompose" }
+
+activity-compose            = { module = "androidx.activity:activity-compose",                              version.ref = "activityCompose" }
+lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose",                  version.ref = "lifecycle" }
+lifecycle-runtime-ktx       = { module = "androidx.lifecycle:lifecycle-runtime-ktx",                        version.ref = "lifecycle" }
+
+kotlinx-serialization-core  = { module = "org.jetbrains.kotlinx:kotlinx-serialization-core",               version.ref = "kotlinxSerialization" }
+kotlinx-serialization-json  = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json",               version.ref = "kotlinxSerialization" }
+
+coil-compose                = { module = "io.coil-kt.coil3:coil-compose",                                   version.ref = "coil" }
+coil-network-okhttp         = { module = "io.coil-kt.coil3:coil-network-okhttp",   version.ref = "coil" }
+
+material-kolor              = { module = "com.materialkolor:material-kolor",                                version.ref = "materialKolor" }
+imagetoolbox-modalsheet     = { module = "com.github.T8RIN.ImageToolboxLibs:modalsheet",                   version.ref = "imageToolboxLibs" }
+compose-shadows-plus        = { module = "com.github.GIGAMOLE:ComposeShadowsPlus",                         version.ref = "composeShadowsPlus" }
+shadow-gadgets-compose      = { module = "com.github.zed-alpha.shadow-gadgets:compose",                    version.ref = "shadowGadgets" }
+
+accompanist-permissions = { module = "com.google.accompanist:accompanist-permissions", version.ref = "accompanistPermissions" }
+
+[bundles]
+compose-core = [
+    "compose-ui",
+    "compose-ui-graphics",
+    "compose-ui-tooling-preview",
+    "compose-animation",
+]
+lifecycle = [
+    "activity-compose",
+    "lifecycle-viewmodel-compose",
+    "lifecycle-runtime-ktx",
+]
+kotlinx-serialization = [
+    "kotlinx-serialization-core",
+    "kotlinx-serialization-json",
+]

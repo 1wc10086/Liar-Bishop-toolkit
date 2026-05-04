@@ -1,0 +1,110 @@
+{
+  "FuncList": [
+    {
+      "Cmt": "bs.bsx.decode",
+      "Ars": ".dat",
+      "Are": ".txt",
+      "Func": [ "BSXScript", "Decode" ],
+      "Parm": {
+        "InputFile": "Path()",
+        "OutputFile": "Path()"
+      }
+    },
+    {
+      "Cmt": "bs.bsx.encode",
+      "Ars": ".txt",
+      "Are": ".dat",
+      "Func": [ "BSXScript", "Encode" ],
+      "Parm": {
+        "InputDat": "Path()",
+        "InputTxt": "Path()",
+        "OutputFile": "Path()"
+      }
+    },
+    {
+      "Cmt": "bs.bsx.split",
+      "Ars": ".txt",
+      "Are": "(dir)",
+      "Func": [ "BSXScript", "Split" ],
+      "Parm": {
+        "InputFile": "Path()",
+        "OutputFolder": "Path()"
+      }
+    },
+    {
+      "Cmt": "bs.bsx.craft",
+      "Ars": "",
+      "Are": "",
+      "Func": [ "BSXScript", "Craft" ],
+      "Parm": {
+        "InputFolder": "Path()",
+        "TemplateTxt": "Path()",
+        "OutputFile": "Path()"
+      }
+    },
+    {
+      "Cmt": "bs.bs.decode",
+      "Ars": ".dat",
+      "Are": ".txt",
+      "Func": [ "BSScript", "Decode" ],
+      "Parm": {
+        "InputFile": "Path()",
+        "OutputFile": "Path()",
+        "Encoding": "List(Shift_JIS,GBK)"
+      }
+    },
+    {
+      "Cmt": "bs.bs.encode",
+      "Ars": ".txt",
+      "Are": ".dat",
+      "Func": [ "BSScript", "Encode" ],
+      "Parm": {
+        "InputDat": "Path()",
+        "InputTxt": "Path()",
+        "OutputFile": "Path()",
+        "Encoding": "List(Shift_JIS,GBK)"
+      }
+    },
+    {
+      "Cmt": "bs.bsa.decode",
+      "Ars": ".bsa",
+      "Are": "(dir)",
+      "Func": [ "BSA", "Decode" ],
+      "Parm": {
+        "InputFile": "Path()",
+        "OutputFolder": "Path()"
+      }
+    },
+    {
+      "Cmt": "bs.bsa.encode",
+      "Ars": "(dir)",
+      "Are": ".bsa",
+      "Func": [ "BSA", "Encode" ],
+      "Parm": {
+        "InputFolder": "Path()",
+        "OutputFile": "Path()",
+        "Version": "List(2,1)"
+      }
+    },
+    {
+      "Cmt": "bs.bsg.decode",
+      "Ars": ".bsg",
+      "Are": ".png",
+      "Func": [ "BSG", "Decode" ],
+      "Parm": {
+        "InputFile": "Path()",
+        "OutputFile": "Path()"
+      }
+    },
+    {
+      "Cmt": "bs.bsg.encode",
+      "Ars": ".png",
+      "Are": ".bsg",
+      "Func": [ "BSG", "Encode" ],
+      "Parm": {
+        "InputFile": "Path()",
+        "OutputFile": "Path()"
+      }
+    }
+  ]
+}
